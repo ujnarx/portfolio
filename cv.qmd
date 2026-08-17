@@ -1,0 +1,14 @@
+---
+title: "CV"
+---
+
+<div class="site-shell">
+<aside class="site-sidebar"><div class="identity"><div class="eyebrow">Computational Scientist</div><h1>Kazi Ashraful Alam</h1><p class="role">Statistical modeling<br>Machine learning<br>Computational biology</p></div><nav class="side-nav"><a href="index.html">Home</a><a href="research.html">Research</a><a href="publications.html">Publications</a><a href="projects.html">Projects</a><a href="notes.html">Notes</a><a href="teaching.html">Teaching</a><a href="cv.html">CV</a><a href="photography.html">Photography</a></nav><div class="side-links"><a href="https://github.com/ujnarx">GitHub ↗</a><a href="https://scholar.google.com/citations?user=RSqHkjgAAAAJ">Google Scholar ↗</a><a href="https://orcid.org/">ORCID ↗</a><a href="mailto:YOUR_EMAIL@example.com">Email ↗</a></div></aside>
+
+<main class="site-main"><div class="page-header cv-header"><div><div class="section-kicker">Curriculum Vitae</div><h2>Kazi Ashraful Alam</h2><p class="page-intro">Physicist · Researcher · Scientific ML · Computational Biology</p></div><a class="download-button" href="cv/Kazi_Ashraful_Alam_CV.pdf">Download PDF ↗</a></div>
+
+<section class="cv-section"><h3>Education</h3><div class="cv-row"><span>2014–2022</span><div><strong>Ph.D. in Physics</strong><p>University of Florida · Theoretical &amp; Computational Condensed Matter Physics</p></div></div><div class="cv-row"><span>2014–2017</span><div><strong>M.S. in Physics</strong><p>University of Florida</p></div></div><div class="cv-row"><span>2008–2011</span><div><strong>B.Sc. in Physics</strong><p>University of Dhaka</p></div></div></section>
+<section class="cv-section"><h3>Research</h3><div class="cv-row"><span>RMT</span><div><strong>Random Matrix Theory</strong><p>Generalized ensembles, Muttalib–Borodin ensembles, spectral statistics, disordered systems.</p></div></div><div class="cv-row"><span>ML</span><div><strong>Machine Learning</strong><p>Scientific ML, interpretable learning, graph neural networks, statistical inference.</p></div></div><div class="cv-row"><span>BIO</span><div><strong>Computational Biology</strong><p>RNA-seq, metagenomics, biological networks, survival analysis, high-dimensional data.</p></div></div></section>
+<section class="cv-section"><h3>Technical skills</h3><div class="skill-cloud"><span>Python</span><span>C++</span><span>Mathematica</span><span>SQL</span><span>NumPy</span><span>SciPy</span><span>Pandas</span><span>Scikit-learn</span><span>PyTorch</span><span>PyTorch Geometric</span><span>TensorFlow</span><span>Git</span><span>GitHub</span><span>LaTeX</span><span>Jupyter</span></div></section>
+<section class="cv-section"><h3>Teaching</h3><div class="cv-row"><span>500+</span><div><strong>Undergraduate students</strong><p>Physics laboratory instruction and quantitative data analysis.</p></div></div></section>
+</main></div>

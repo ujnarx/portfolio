@@ -1,0 +1,44 @@
+---
+title: "Teaching"
+---
+
+<div class="site-shell">
+ <aside class="site-sidebar">
+  <div class="identity">
+   <div class="eyebrow">Computational Scientist</div>
+   <h1>Kazi Ashraful Alam</h1>
+   <p class="role">Statistical modeling<br>Machine learning<br>Computational biology</p>
+  </div>
+  <nav class="side-nav">
+   <a href="index.html">Home</a>
+   <a href="research.html">Research</a>
+   <a href="publications.html">Publications</a>
+   <a href="projects.html">Projects</a>
+   <a href="notes.html">Notes</a>
+   <a href="teaching.html">Teaching</a>
+   <a href="cv.html">CV</a>
+   <a href="photography.html">Photography</a>
+  </nav>
+  <div class="side-links"><a href="https://github.com/ujnarx">GitHub ↗</a>
+   <a href="https://scholar.google.com/citations?user=RSqHkjgAAAAJ">Google Scholar ↗</a>
+   <a href="https://orcid.org/">ORCID ↗</a>
+   <a href="mailto:YOUR_EMAIL@example.com">Email ↗</a>
+  </div>
+ </aside>
+
+<main class="site-main">
+<div class="page-header"><div class="section-kicker">Classroom</div>
+<h2>Teaching experience</h2>
+<p class="page-intro">A record of academic instruction, curriculum development, and student mentorship.</p></div>
+
+<div class="project-list">
+<article class="project-card featured"><div class="project-meta">Summer 2026 &middot; Genome Centre, icddr,b</div><h3>Course Designer & Instructor</h3><p>&middot; Designed and taught a new machine learning course from scratch.</p><p>&middot; Developed curriculum, lectures, and comprehensive notes for 30+ researchers and students with little or no prior exposure to machine learning.</p></article>
+
+<article class="project-card featured"><div class="project-meta">Aug. 2014 – July 2022 &middot; University of Florida</div><h3>Graduate Teaching Assistant</h3><p>&middot; Instructed over 500 undergraduate students in introductory physics laboratory courses.</p><p>&middot; Instructed over 500 undergraduate students in introductory physics discussion sessions.</p></article>
+
+<!--
+<div class="research-bridge">
+  complexity &middot; statistics &middot; structure &middot; inference
+</div>
+-->
+</main></div>

@@ -1,0 +1,11 @@
+---
+title: "Muttalib–Borodin Ensembles"
+---
+
+# Muttalib–Borodin Ensembles
+
+Muttalib–Borodin ensembles generalize the Vandermonde interaction through a deformation parameter.
+
+They provide a natural setting for studying non-classical spectral statistics and generalized two-body interactions.
+
+This note will develop the joint probability distribution, equilibrium measure, kernels, and numerical methods.

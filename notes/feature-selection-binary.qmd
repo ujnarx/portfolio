@@ -1,0 +1,11 @@
+---
+title: "Feature Selection for Binary Data"
+---
+
+# Feature Selection for Binary Data
+
+Binary predictors require some care because many standard continuous-variable screening intuitions do not transfer directly.
+
+Useful approaches include mutual information, chi-square screening, logistic regularization, tree-based importance, and stability-based selection.
+
+This note will compare these methods in practical high-dimensional settings.

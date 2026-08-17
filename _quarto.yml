@@ -1,0 +1,39 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Kazi Ashraful Alam"
+  description: "Physicist working at the intersection of statistical modeling, machine learning, and computational biology."
+  site-url: "https://ujnarx.github.io"
+  navbar: false
+  open-graph: true
+  twitter-card: true
+
+format:
+  html:
+    theme: none
+    css: styles.css
+    toc: false
+    page-layout: full
+    html-math-method: mathjax
+    smooth-scroll: true
+    include-in-header:
+      - text: |
+          <link rel="preconnect" href="https://fonts.googleapis.com">
+          <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+          <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+    include-after-body:
+      - text: |
+          <script>
+          document.addEventListener("DOMContentLoaded", () => {
+            const path = window.location.pathname.split("/").pop() || "index.html";
+            document.querySelectorAll(".side-nav a").forEach(a => {
+              const href = a.getAttribute("href").split("/").pop();
+              if (href === path || (path === "" && href === "index.html")) a.classList.add("active");
+            });
+          });
+          </script>
+
+execute:
+  freeze: auto

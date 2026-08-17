@@ -1,0 +1,16 @@
+---
+title: "Random Matrix Theory in Metagenomics"
+---
+
+# Random Matrix Theory in Metagenomics
+
+High-dimensional microbial abundance matrices provide a natural setting for spectral methods.
+
+Potential questions include:
+
+- How much of the spectrum is explained by sampling noise?
+- Can bulk spectral behavior be predicted by appropriate null models?
+- Do disease-associated or ecological transitions create spectral outliers?
+- How should compositional constraints alter the null ensemble?
+
+This is an exploratory research direction rather than a claim of established methodology.

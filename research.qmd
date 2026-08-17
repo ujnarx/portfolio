@@ -1,0 +1,50 @@
+---
+title: "Research"
+---
+
+<div class="site-shell">
+ <aside class="site-sidebar">
+  <div class="identity">
+   <div class="eyebrow">Computational Scientist</div>
+   <h1>Kazi Ashraful Alam</h1>
+   <p class="role">Statistical modeling<br>Machine learning<br>Computational biology</p>
+  </div>
+  <nav class="side-nav">
+   <a href="index.html">Home</a>
+   <a href="research.html">Research</a>
+   <a href="publications.html">Publications</a>
+   <a href="projects.html">Projects</a>
+   <a href="notes.html">Notes</a>
+   <a href="teaching.html">Teaching</a>
+   <a href="cv.html">CV</a>
+    <a href="photography.html">Photography</a>
+  </nav>
+  <div class="side-links"><a href="https://github.com/ujnarx">GitHub ↗</a>
+   <a href="https://scholar.google.com/citations?user=RSqHkjgAAAAJ">Google Scholar ↗</a>
+   <a href="https://orcid.org/">ORCID ↗</a>
+   <a href="mailto:YOUR_EMAIL@example.com">Email ↗</a>
+  </div>
+ </aside>
+
+<main class="site-main">
+<div class="page-header"><div class="section-kicker">complexity &middot; statistics &middot; structure &middot; inference</div>
+<h2>Research</h2>
+<p class="page-intro">My work connects mathematical methods for complex systems with machine learning and biological data.</p></div>
+
+<section id="random-matrix-theory" class="research-block"><div class="research-number">01</div><div><h3>Random Matrix Theory</h3><p>My earlier research focused on random matrix theory, statistical physics, and mesoscopic disordered systems. I am interested in how microscopic interactions shape collective spectral behavior. A recurring computational problem is to obtain limiting eigenvalue densities and spectral correlations for ensembles beyond the classical Gaussian and Wishart families. 
+<div class="tag-list"><span>Generalized ensembles</span><span>Muttalib–Borodin</span><span>β-ensembles</span><span>Spectral density</span><span>Correlation functions</span><span>Anderson transition</span></div></div></section>
+
+<section id="scientific-machine-learning" class="research-block"><div class="research-number">02</div><div><h3>Scientific &amp; Interpretable Machine Learning</h3><p>I am interested in machine learning as a scientific inference tool: not simply mapping inputs to predictions, but exposing structure, uncertainty, and mechanisms in complex data. This includes regularized statistical models, representation learning, graph-based models, survival analysis, and physics-informed approaches. 
+<div class="tag-list"><span>Scientific ML</span><span>PINNs</span><span>Feature selection</span><span>Interpretable ML</span><span>Graph neural networks</span><span>Statistical inference</span></div></div></section>
+
+<section id="computational-biology" class="research-block"><div class="research-number">03</div><div><h3>Computational Biology</h3><p>My current interests include high-dimensional molecular data and microbial communities, where biological structure is often obscured by dimensionality, noise, compositional constraints, and complex dependencies. An emerging direction is to investigate whether random matrix theory and spectral statistics can provide principled ways to distinguish signal from high-dimensional biological noise. 
+<div class="tag-list"><span>RNA-seq</span><span>Shotgun metagenomics</span><span>Microbial ecology</span><span>Compositional data</span><span>Biological networks</span><span>Survival analysis</span></div></div></section>
+
+<section id="disease-dynamics" class="research-block"><div class="research-number">04</div><div><h3>Network &amp; Disease Dynamics</h3><p>I am developing network-informed approaches to disease forecasting, combining household and social-contact structures with spatial and temporal information. A central project focuses on diarrheal disease in rural Bangladesh, with the goal of predicting household-level risk one to four weeks ahead and translating model outputs into interpretable risk maps. 
+<div class="tag-list"><span>Graph ML</span><span>Spatio-temporal modeling</span><span>Epidemiology</span><span>Early warning</span></div></div></section>
+<!--
+<div class="research-bridge">
+  complexity &middot; statistics &middot; structure &middot; inference
+</div>
+-->
+</main></div>

@@ -1,0 +1,184 @@
+---
+title: "Publications"
+---
+
+```{=html}
+<div class="site-shell">
+<aside class="site-sidebar">
+	<div class="identity"><div class="eyebrow">Computational Scientist</div><h1>Kazi Ashraful Alam</h1><p class="role">Statistical modeling<br>Machine learning<br>Computational biology</p></div>
+
+<nav class="side-nav"><a href="index.html">Home</a><a href="research.html">Research</a><a href="publications.html">Publications</a><a href="projects.html">Projects</a><a href="notes.html">Notes</a><a href="teaching.html">Teaching</a><a href="cv.html">CV</a><a href="photography.html">Photography</a></nav>
+
+<div class="side-links"><a href="https://github.com/ujnarx">GitHub ↗</a><a href="https://scholar.google.com/citations?user=RSqHkjgAAAAJ">Google Scholar ↗</a><a href="https://orcid.org/">ORCID ↗</a><a href="mailto:YOUR_EMAIL@example.com">Email ↗</a></div></aside>
+
+<main class="site-main">
+<div class="page-header"><div class="section-kicker">Works</div>
+<h2>Publications</h2>
+<p class="page-intro">Selected recent publications.</p></div>
+
+<!--
+<div class="publication-note">Publication metadata below has been checked against the University of Florida publication list and public scholarly records. Add your final links to your own copies where appropriate.</div>
+-->
+
+<!--
+<section class="pub-year"><h3>2026</h3><div class="publication"><h4>On the solution of a class of random matrix ensembles with generalized two-body interactions and arbitrary confining potentials</h4><p class="authors">Kazi Alam, Swapnil Yadav, K. A. Muttalib</p><p class="venue">Arabian Journal of Mathematics</p><div class="pub-links"><a href="https://doi.org/10.1007/s40065-025-00609-w">DOI ↗</a></div></div></section>
+<section class="pub-year"><h3>2022</h3><div class="publication"><h4>Conductance distribution across the Anderson transition in a random matrix model</h4><p class="authors">K. A. Alam, K. A. Muttalib</p><p class="venue">Physical Review B 106, 184203 (2022)</p><div class="pub-links"><a href="https://doi.org/10.1103/PhysRevB.106.184203">DOI ↗</a></div></div></section>
+<section class="pub-year"><h3>2021</h3><div class="publication"><h4>Nonmonotonic confining potential and eigenvalue density transition for generalized random matrix model</h4><p class="authors">Swapnil Yadav, Kazi Alam, K. A. Muttalib, Dong Wang</p><p class="venue">Physical Review E 103, 042137 (2021)</p><div class="pub-links"><a href="https://doi.org/10.1103/PhysRevE.103.042137">DOI ↗</a><a href="https://arxiv.org/abs/2010.08856">arXiv ↗</a></div></div></section>
+<section class="pub-year"><h3>2020</h3><div><div class="publication"><h4>On the computation of density and two-point correlation functions of a class of random matrix ensembles</h4><p class="authors">Kazi Alam, Swapnil Yadav, K. A. Muttalib</p><p class="venue">arXiv:2010.10330 (2020)</p><div class="pub-links"><a href="https://arxiv.org/abs/2010.10330">arXiv ↗</a></div></div><div class="publication"><h4>Generalized random matrix model with additional interactions</h4><p class="authors">Swapnil Yadav, Kazi Alam, K. A. Muttalib, Dong Wang</p><p class="venue">Journal of Physics A: Mathematical and Theoretical 53, 015001 (2020)</p><div class="pub-links"><a href="https://doi.org/10.1088/1751-8121/ab56e0">DOI ↗</a><a href="https://arxiv.org/abs/1908.03726">arXiv ↗</a></div></div></div></section>
+<section class="pub-year"><h3>2017</h3><div class="publication"><h4>On Boundedness of Entropy of Photon Gas in Noncommutative Spacetime</h4><p class="authors">Kazi Ashraful Alam, Mir Mehedi Faruk</p><p class="venue">Advances in High Energy Physics (2017)</p><div class="pub-links"><a href="https://doi.org/10.1155/2017/7289625">DOI ↗</a></div></div></section>
+-->
+
+<section class="pub-year">
+  <h3>2026</h3>
+  <div>
+	  <div class="publication">
+	    <h4>Universality of Gaussian-Mixture Reverse Kernels in Conditional Diffusion</h4>
+	    <p class="authors">N. Ishtiaque, S. A. Haque, K. A. Alam, F. Jahara</p>
+	    <p class="venue">arXiv preprint arXiv:2604.13470 (2026)</p>
+	    <div class="pub-links"><a href="https://arxiv.org/abs/2604.13470" target="_blank" rel="noopener">arXiv ↗</a></div>
+	  </div>
+	
+	  <div class="publication">
+	    <h4>On the solution of a class of random matrix ensembles with generalized two-body interactions and arbitrary confining potentials</h4>
+	    <p class="authors">K. Alam, S. Yadav, K. A. Muttalib</p>
+	    <p class="venue">Arabian Journal of Mathematics, 1-10 (2026)</p>
+	    <div class="pub-links"><a href="https://rdcu.be/e1j4y" target="_blank" rel="noopener">DOI ↗</a></div>
+	  </div>
+	</div>
+</section>
+
+
+<section class="pub-year">
+  <h3>2024</h3>
+  <div>
+	  <div class="publication">
+	    <h4>Machine Learning Optimization of Isocenter Placement for VMAT TBI</h4>
+	    <p class="authors">C. Sawyer, K. Alam, J. Peters, A. Diaz, M. Vargas, N. Figura, J. Penagaricano, ...</p>
+	    <p class="venue">AAPM 66th Annual Meeting &amp; Exhibition (2024)</p>
+	    <div class="pub-links"><a href="https://aapm.confex.com/aapm/2024am/meetingapp.cgi/Paper/13199" target="_blank" rel="noopener">Abstract ↗</a></div>
+	  </div>
+	</div>
+</section>
+
+
+<section class="pub-year">
+  <h3>2023</h3>
+  <div>
+	  <div class="publication">
+	    <h4>Conductance distribution in a random matrix model</h4>
+	    <p class="authors">Kazi Alam, Khandker Muttalib</p>
+	    <p class="venue">APS March Meeting Abstracts 2023, TT02. 001 (2023)</p>
+	    <div class="pub-links"><a href="https://ui.adsabs.harvard.edu/abs/2023APS..MARTT2001A/abstract" target="_blank" rel="noopener">Abstract ↗</a></div>
+	  </div>
+	</div>
+</section>
+
+
+<section class="pub-year">
+  <h3>2022</h3>
+  <div>
+	  <div class="publication">
+	    <h4>Conductance distribution across the Anderson transition in a random matrix model</h4>
+	    <p class="authors">Kazi A. Alam, K. A. Muttalib</p>
+	    <p class="venue">Physical Review B 106 (18), 184203 (2022)</p>
+	    <div class="pub-links"><a href="https://journals.aps.org/prb/abstract/10.1103/PhysRevB.106.184203" target="_blank" rel="noopener">DOI ↗</a></div>
+	  </div>
+	
+	  <div class="publication">
+	    <h4>Distribution of conductance in disordered mesoscopic systems</h4>
+	    <p class="authors">K. Alam, K. Muttalib</p>
+	    <p class="venue">APS March Meeting Abstracts 2022, W48. 002 (2022)</p>
+	    <div class="pub-links"><a href="https://ui.adsabs.harvard.edu/abs/2022APS..MARW48002A/abstract" target="_blank" rel="noopener">Abstract ↗</a></div>
+	  </div>
+	
+	  <div class="publication">
+	    <h4>Anderson Transition and Random Matrix Ensembles</h4>
+	    <p class="authors">K. A. Alam</p>
+	    <p class="venue">University of Florida (2022)</p>
+	    <div class="pub-links"><a href="https://search.proquest.com/openview/b19eac07ddc2ca20d167ada646aad827/1?pq-origsite=gscholar&cbl=18750&diss=y" target="_blank" rel="noopener">Thesis ↗</a></div>
+	  </div>
+	</div>
+</section>
+
+
+<section class="pub-year">
+  <h3>2021</h3>
+  <div>
+	  <div class="publication">
+	    <h4>Nonmonotonic confining potential and eigenvalue density transition for generalized random matrix model</h4>
+	    <p class="authors">S. Yadav, K. Alam, K. A. Muttalib, D. Wang</p>
+	    <p class="venue">Physical Review E 103 (4), 042137 (2021)</p>
+	    <div class="pub-links"><a href="https://doi.org/10.1103/PhysRevE.103.042137" target="_blank" rel="noopener">DOI ↗</a><a href="https://arxiv.org/abs/2010.08856" target="_blank" rel="noopener">arXiv ↗</a></div>
+	  </div>
+	
+	  <div class="publication">
+	    <h4>Generalized Muttalib-Borodin ensembles, Laguerre β-ensembles and effective potentials</h4>
+	    <p class="authors">S. Yadav, K. Alam, K. Muttalib, D. Wang</p>
+	    <p class="venue">APS March Meeting Abstracts 2021, X22. 013 (2021)</p>
+	    <div class="pub-links"><a href="https://ui.adsabs.harvard.edu/abs/2021APS..MARX22013Y/abstract" target="_blank" rel="noopener">Abstract ↗</a></div>
+	  </div>
+	
+	  <div class="publication">
+	    <h4>Density and other spectral properties of Muttalib-Borodin ensembles and gamma-ensembles in Random Matrix Theory</h4>
+	    <p class="authors">K. Alam, S. Yadav, K. Muttalib</p>
+	    <p class="venue">APS March Meeting Abstracts 2021, X22. 012 (2021)</p>
+	    <div class="pub-links"><a href="https://ui.adsabs.harvard.edu/abs/2021APS..MARX22012A/abstract" target="_blank" rel="noopener">Abstract ↗</a></div>
+	  </div>
+	</div>
+</section>
+
+
+<section class="pub-year">
+  <h3>2020</h3>
+  <div>
+	  <div class="publication">
+	    <h4>Generalized random matrix model with additional interactions</h4>
+	    <p class="authors">S. Yadav, K. Alam, K. A. Muttalib, D. Wang</p>
+	    <p class="venue">Journal of Physics A: Mathematical and Theoretical 53 (1), 015001 (2020)</p>
+	    <div class="pub-links"><a href="https://iopscience.iop.org/article/10.1088/1751-8121/ab56e0/meta" target="_blank" rel="noopener">DOI ↗</a></div>
+	  </div>
+	
+	  <div class="publication">
+	    <h4>On the computation of density and two-point correlation functions of a class of random matrix ensembles</h4>
+	    <p class="authors">K. Alam, S. Yadav, K. A. Muttalib</p>
+	    <p class="venue">arXiv preprint arXiv:2010.10330 (2020)</p>
+	    <div class="pub-links"><a href="https://arxiv.org/abs/2010.10330" target="_blank" rel="noopener">arXiv ↗</a></div>
+	  </div>
+	
+	  <div class="publication">
+	    <h4>Non-monotonic confining potential for generalized random matrix model</h4>
+	    <p class="authors">S. Yadav, K. Alam, K. A. Muttalib, D. Wang</p>
+	    <p class="venue">arXiv e-prints, arXiv:2010.08856 (2020)</p>
+	    <div class="pub-links"><a href="https://arxiv.org/abs/2010.08856" target="_blank" rel="noopener">arXiv ↗</a></div>
+	  </div>
+	
+	  <div class="publication">
+	    <h4>Equilibrium density calculation of generalized Muttalib-Borodin ensembles</h4>
+	    <p class="authors">S. Yadav, K. Alam, K. Muttalib, D. Wang</p>
+	    <p class="venue">Bulletin of the American Physical Society 65 (2020)</p>
+	    <div class="pub-links"><a href="https://meetings.aps.org/Meeting/MAR20/Session/R45.8" target="_blank" rel="noopener">Link ↗</a></div>
+	  </div>
+	
+	  <div class="publication">
+	    <h4>Computation of correlation functions and various statistical quantities of different types of Random Matrix Ensembles</h4>
+	    <p class="authors">K. Alam, S. Yadav, K. Muttalib</p>
+	    <p class="venue">Bulletin of the American Physical Society 65 (2020)</p>
+	    <div class="pub-links"><a href="https://meetings.aps.org/Meeting/MAR20/Session/U45.7" target="_blank" rel="noopener">Link ↗</a></div>
+	  </div>
+	</div>
+</section>
+
+
+<section class="pub-year">
+  <h3>2017</h3>
+  <div>
+	  <div class="publication">
+	    <h4>On Boundedness of Entropy of Photon Gas in Noncommutative Spacetime</h4>
+	    <p class="authors">K. A. Alam, M. M. Faruk</p>
+	    <p class="venue">Advances in High Energy Physics 2017 (1), 7289625 (2017)</p>
+	    <div class="pub-links"><a href="https://doi.org/10.1155/2017/7289625" target="_blank" rel="noopener">DOI ↗</a></div>
+	  </div>
+	<div>
+</section>
+</main></div>
+```

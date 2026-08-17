@@ -1,0 +1,11 @@
+---
+title: "Why Transformers Are Useful in Biology"
+---
+
+# Why Transformers Are Useful in Biology
+
+Biological sequences and molecular systems contain long-range dependencies, context, and hierarchical structure.
+
+Attention mechanisms provide a flexible way to model these dependencies, while pretrained representations can transfer across related biological tasks.
+
+This note will develop the connection to sequence models, protein language models, genomics, and multimodal biological learning.

@@ -1,0 +1,416 @@
+:root {
+  --paper: #fbfbf8;
+  --ink: #171816;
+  --muted: #72736c;
+  --line: #dcdcd5;
+  --accent: #195766;
+  --accent-soft: #e4eff0;
+  --max: 2100px;
+  --side: 350px;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Iowan Old Style", "Charter", "Baskerville", "Georgia", serif;
+  /* font-family: serif; */
+  font-size: 18px;
+  text-align: justify;
+}
+a { color: inherit; text-underline-offset: 3px; }
+#quarto-content, .page-columns, main.content {
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.page-columns {
+  display: block !important;
+}
+
+main.content {
+  min-width: 0 !important;
+}
+.quarto-title-block, #quarto-header, .navbar { display: none !important; }
+.site-shell { min-height: 100vh; display: grid; grid-template-columns: var(--side) minmax(0,1fr); }
+.site-sidebar {
+  position: sticky; top: 0; height: 100vh; padding: 60px 45px 45px;
+  /*border-right: 1px solid var(--line);*/ background: rgba(251,251,248,.96);
+  display: flex; flex-direction: column; z-index: 5;
+}
+.profile-panel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+
+.profile-photo {
+  margin-top: 50px;
+  margin-bottom: 30px;
+  width: 100%;
+  max-width: 180px;       /* Prevents the image from getting too large */
+  object-position: 25% 75%;
+  height: auto;
+  aspect-ratio: 1 / 1;   /* Modern portrait aspect ratio (adjust to 1/1 for square) */
+  object-fit: cover;     /* Ensures photo fills frame without stretching */
+  border-radius: 50%;    /* Optional: subtle rounded corners */
+  /* 1. Add padding to create the gap */
+  padding: 2px; /* <--- Change this number to make the gap larger or smaller */
+  
+  /* 2. Your border will now sit exactly 8px outside the image */
+  border: 1px solid var(--accent-soft); /* Optional: clean subtle border */
+  
+  /* Optional: If you want the gap to be a specific color instead of transparent, add a background color */
+  /* background-color: white; */
+}
+
+.eyebrow,.section-kicker,.project-meta,.panel-label,.note-type,.pub-index {
+  font: 500 11px/1.2 "IBM Plex Mono", monospace;
+  letter-spacing: .13em; text-transform: uppercase;
+}
+.eyebrow { color: var(--accent); }
+.section-kicker { color: var(--accent); }
+.identity h1 { font-size: 30px; line-height: .94; letter-spacing: -.02em; font-weight: 500; margin: 13px 0 10px; }
+.identity .role { color: var(--muted); font-size: 18px; line-height: 1.22; margin: 0; }
+.side-nav { display:flex; flex-direction:column; gap:4px; margin-top:52px; }
+.side-nav a { text-decoration:none; color:#64655f; padding:5px 0; font-size:17px; transition:.15s; }
+.side-nav a:hover,.side-nav a.active { color:var(--accent); }
+.side-nav a.active { font-weight:600; }
+.side-links { margin-top:auto; display:flex; flex-direction:column; gap:6px; font: 12px/1.3 "IBM Plex Mono",monospace; }
+.side-links a { color:#777870; text-decoration:none; }
+.side-links a:hover { color:var(--accent); }
+.site-main {
+  width: 100%;
+  max-width: var(--max);
+  min-width: 0;
+  margin: 0 auto;
+  padding: 74px clamp(36px,7vw,110px) 110px 40px;
+}
+.home-main, .homepage { padding-top:88px; }
+.hero-grid {
+  display:grid;
+  grid-template-columns:minmax(0,1.15fr) minmax(280px,.85fr);
+  gap:clamp(42px,6vw,80px);
+  align-items:start;
+  width:100%;
+  min-width:0;
+}
+.hero-copy h2,.page-header h2 { font-size:clamp(35px,6vw,45px); line-height:.87; letter-spacing:-.03em; font-weight:500; margin:14px 0 30px; }
+.hero-copy h2 em { color:var(--accent); font-style:normal; }
+.hero-copy p { max-width:680px; color:#484943; line-height:1.48; margin:0 0 17px; }
+.hero-copy .lead { color:var(--ink); font-size:22px; line-height:1.35; }
+.hero-copy strong { font-weight:600; color:#272824; }
+.button-row { display:flex; gap:24px; margin-top:30px; }
+.text-button { color:var(--accent); font:12px "IBM Plex Mono",monospace; text-decoration:none; }
+.spectral-panel {
+  border:1px solid var(--line);
+  padding:25px 23px 20px;
+  background:#fdfdfa;
+  width:100%;
+  min-width:0;
+  margin-top:34px;
+}
+.spectral-panel svg { display:block; width:100%; height:auto; margin-top:10px; }
+.axis { stroke:#777; stroke-width:1; }
+.density { fill:none; stroke:var(--accent); stroke-width:2.3; }
+.svg-label { fill:#6c6d66; font:16px "IBM Plex Mono",monospace; }
+.panel-caption { color:#777870; font-size:15px; line-height:1.35; margin-top:5px; }
+.spectral-equation { display:flex; flex-wrap:wrap; gap:18px; align-items:baseline; font-size:25px; min-height:42px; }
+.spectral-equation span:first-child { color:var(--accent); font-size:32px; }
+.research-strip { margin-top:115px; border-top:1px solid var(--line); padding-top:24px; }
+.direction-grid { display:grid; grid-template-columns:1fr 1fr; margin-top:18px; }
+.direction-grid a { text-decoration:none; padding:17px 8px 17px 0; border-bottom:1px solid var(--line); font-size:20px; }
+.direction-grid a:hover { color:var(--accent); }
+.direction-grid span { color:var(--accent); font:11px "IBM Plex Mono",monospace; margin-right:14px; }
+.statement { margin-top:105px; max-width:780px; }
+.statement blockquote { border:0; margin:20px 0 0; padding:0; font-size:clamp(30px,3.3vw,45px); line-height:1.06; letter-spacing:-.03em; }
+.page-header { margin-bottom:66px; }
+.page-header h2 { margin-bottom:17px; }
+.page-intro { max-width:720px; font-size:18px; line-height:1.4; color:#4c4d47; margin:0; }
+.research-block { display:grid; grid-template-columns:70px minmax(0,900px); gap:25px; padding:46px 0; border-top:1px solid var(--line); }
+.research-number { color:var(--accent); font:11px "IBM Plex Mono",monospace; }
+.research-block h3,.project-card h3 { font-size:32px; line-height:1.05; font-weight:500; letter-spacing:-.03em; margin:0 0 16px; }
+.research-block p,.project-card p { max-width:780px; color:#4c4d47; line-height:1.48; margin:0 0 17px; }
+.tag-list { display:flex; flex-wrap:wrap; gap:7px; margin:18px 0 21px; }
+.tag-list span,.skill-cloud span { border:1px solid #d2d3cc; padding:5px 8px; color:#676861; font:11px "IBM Plex Mono",monospace; }
+.research-bridge { border-top:1px solid var(--line); margin-top:40px; padding-top:45px; color:var(--accent); font-size:24px; }
+.publication-note { max-width:760px; padding:17px 19px; background:#f0f1eb; color:#666760; font-size:15px; line-height:1.45; margin-bottom:58px; }
+.pub-year { display:grid; grid-template-columns:80px minmax(0,850px); gap:25px; padding:23px 0 32px; border-top:1px solid var(--line); }
+.pub-year > h3 { margin:0; color:var(--accent); font:12px "IBM Plex Mono",monospace; padding: 14px; }
+.publication { 
+  margin-bottom:38px; 
+  /* 1. Add generous padding so the background color has room to breathe */
+  padding: 14px; 
+  /* 2. Pull the box outward by the exact same amount so the text stays aligned! */
+  margin-left: -14px;
+  margin-right: -14px;}
+.publication h4 { font-size:21px; line-height:1.1; font-weight:500; margin:0 0 9px; }
+/* 2. Hover State (What happens when the mouse enters) */
+.publication:hover {
+  background-color: #f0f1eb; /* A very subtle gray background highlight */
+  transform: scale(1.0);            /* Slides the entire row slightly to the right */
+  border-bottom-color: transparent;      /* Hides the bottom border so it looks like a card */
+  cursor: pointer;                       /* Changes the mouse arrow to a clicking hand */
+}
+.authors,.venue { margin:0 0 4px; color:#666760; }
+.venue { font-style:italic; }
+.pub-links { display:flex; gap:18px; margin-top:11px; font:10px "IBM Plex Mono",monospace; }
+.pub-links a { 
+  color:var(--accent); 
+  text-decoration:none; 
+  /* Tells the browser to smoothly animate any changes over 0.2 seconds */
+  transition: all 0.2s ease-in-out;}
+/* 2. Hover State (How it looks when the mouse touches it) */
+.pub-links a:hover {
+  color: #CC5500; /* Darkens the text so it 'pops' */
+  
+  /* Adds a custom, modern underline */
+  text-decoration: underline;
+  text-decoration-thickness: 1px; /* Makes the underline thin and crisp */
+  text-underline-offset: 4px;     /* Pushes the underline down so it doesn't cross the letters */
+}
+.project-list { max-width:1000px; display:grid; grid-template-columns:1fr 1fr; gap:1px; background:var(--line); }
+.project-card { background:var(--paper); padding:32px 29px 37px; min-height:285px; }
+.project-card.featured { grid-column:1/-1; min-height:0; }
+.project-meta { color:var(--accent); margin-bottom:17px; }
+.project-pipeline { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin:23px 0 8px; color:#666760; font:9px "IBM Plex Mono",monospace; }
+.project-pipeline b { color:var(--accent); font-weight:400; }
+.notes-list { max-width:900px; border-top:1px solid var(--line); }
+.note-row { display:grid; grid-template-columns:72px minmax(0,1fr) 18px; gap:20px; padding:20px 0; border-bottom:1px solid var(--line); text-decoration:none; }
+.note-row:hover { color:var(--accent); }
+.note-row strong { display:block; font-size:22px; font-weight:500; }
+.note-row small { display:block; margin-top:3px; color:#777870; font-size:15px; }
+.note-type { color:var(--accent); }
+.notes-foot { margin-top:40px; color:#777870; font-size:15px; }
+
+/*-------------------------------------------------------------*/
+
+/* .teaching-feature { max-width:880px; display:grid; grid-template-columns:220px 1fr; gap:48px; padding:40px 0; border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+.big-number { color:var(--accent); font-size:100px; line-height:.75; letter-spacing:-.08em; }
+.teaching-feature h3 { margin:0 0 14px; font-size:30px; font-weight:500; }
+.teaching-feature p,.teaching-grid p { color:#666760; line-height:1.45; }
+.teaching-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:35px; margin-top:60px; }
+.teaching-grid article { border-top:1px solid var(--line); padding-top:17px; }
+.teaching-grid h3 { font-size:20px; font-weight:500; } */
+/* Container Spacing */
+.teaching-list {
+  margin-top: 48px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Individual Experience Row */
+.teaching-row {
+  display: grid;
+  grid-template-columns: 140px 1fr; /* Left column for dates, right for details */
+  gap: 32px;
+  padding: 32px 0;
+  border-top: 1px solid var(--line, #e2e2df);
+}
+
+/* Left Column: Metadata (Dates & Location) */
+.teaching-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.teaching-meta .date {
+  font: 500 11px/1.4 var(--font-mono, monospace);
+  letter-spacing: .05em;
+  text-transform: uppercase;
+  color: #111;
+}
+
+.teaching-meta .location {
+  font-family: var(--font-body, sans-serif);
+  font-size: 0.85rem;
+  color: #666;
+}
+
+/* Right Column: Text & Headers */
+.teaching-details h3 {
+  font-family: var(--font-heading, serif);
+  font-size: 1.3rem;
+  font-weight: 500;
+  color: #111;
+  margin: 0 0 4px 0;
+}
+
+.teaching-details .institution {
+  font-family: var(--font-body, sans-serif);
+  font-size: 1rem;
+  font-weight: 400;
+  color: #555;
+  margin: 0 0 12px 0;
+}
+
+.teaching-details .course-title {
+  display: inline-block;
+  font-family: var(--font-mono, monospace);
+  font-size: 0.85rem;
+  background-color: rgba(0,0,0,0.03);
+  padding: 4px 8px;
+  border-radius: 4px;
+  margin-bottom: 16px;
+  color: #333;
+}
+
+/* Bulleted Tasks */
+.task-list {
+  margin: 0;
+  padding-left: 20px; /* Aligns bullets nicely */
+  color: #333;
+}
+
+.task-list li {
+  margin-bottom: 8px;
+  line-height: 1.6;
+}
+
+.task-list li:last-child {
+  margin-bottom: 0;
+}
+
+/*-------------------------------------------------------------*/
+
+.cv-header { display:flex; justify-content:space-between; gap:30px; align-items:end; }
+.download-button { border:1px solid #bcbdb6; padding:9px 12px; color:var(--accent); text-decoration:none; font:9px "IBM Plex Mono",monospace; white-space:nowrap; }
+.cv-section { margin-top:115px; max-width:900px; border-top:1px solid var(--line); padding:33px 0 42px; }
+.cv-section > h3 { font-size:20px; font-weight:500; margin:0 0 28px; }
+.cv-row { display:grid; grid-template-columns:105px 1fr; gap:25px; margin-bottom:21px; }
+.cv-row > span { color:var(--accent); font:11px "IBM Plex Mono",monospace; }
+.cv-row strong { font-size:19px; font-weight:500; }
+.cv-row p { margin:3px 0 0; color:#71726b; }
+.exp-section { margin-top:115px; max-width:900px; border-top:1px solid var(--line); padding:33px 0 42px; }
+.exp-section > h3 { font: 500 11px/1.2 "IBM Plex Mono", monospace; letter-spacing: .13em; text-transform: uppercase; margin:0 0 28px; color: var(--accent);}
+.exp-row { display:grid; grid-template-columns:105px 1fr; gap:25px; margin-bottom:12px; border-bottom:1px solid var(--line); padding-bottom: 13px; }
+.exp-row > span { font:12px "IBM Plex Mono",monospace; }
+.exp-row strong { font-size:19px; font-weight:500; }
+.exp-row p { margin:3px 0 0; color:#71726b; }
+.skill-cloud { display:flex; flex-wrap:wrap; gap:8px; }
+@media (max-width:900px) {
+  .site-shell { display:block; }
+  .site-sidebar { position:relative; height:auto; padding:24px 24px 20px; border-right:0; border-bottom:1px solid var(--line); }
+  .side-nav { flex-direction:row; flex-wrap:wrap; gap:2px 18px; margin-top:25px; }
+  .side-links { flex-direction:row; flex-wrap:wrap; margin-top:18px; gap:8px 18px; }
+  .site-main { width:100%; max-width:none; padding:55px 24px 80px; }
+  .hero-grid { grid-template-columns:1fr; gap:55px; }
+  .spectral-panel { max-width:650px; margin-top:0; }
+  .project-list,.teaching-grid { grid-template-columns:1fr; }
+  .project-card.featured { grid-column:auto; }
+}
+@media (max-width:620px) {
+  .hero-copy h2,.page-header h2 { font-size:53px; }
+  .direction-grid { grid-template-columns:1fr; }
+  .research-block,.pub-year,.teaching-feature,.cv-row { grid-template-columns:1fr; gap:10px; }
+  .teaching-grid { gap:25px; }
+  .cv-header { display:block; }
+  .download-button { display:inline-block; margin-top:16px; }
+}
+
+/* Homepage: explicit layout override */
+.home-main {
+  width: 100%;
+  max-width: var(--max);
+  min-width: 0;
+  margin: 0 auto;
+  padding-top: 88px;
+}
+.home-main .hero-grid {
+  width: 100%;
+  min-width: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(280px, 0.85fr);
+  gap: clamp(42px, 6vw, 80px);
+  align-items: start;
+}
+.home-main .hero-copy,
+.home-main .spectral-panel {
+  min-width: 0;
+}
+.home-main .spectral-panel {
+  width: 100%;
+  margin-top: 34px;
+}
+@media (max-width: 1050px) {
+  .home-main .hero-grid { grid-template-columns: 1fr; }
+  .home-main .spectral-panel { max-width: 650px; margin-top: 0; }
+}
+@media (max-width: 900px) {
+  .home-main { width: 100%; max-width: none; padding-top: 55px; }
+}
+
+/* 1. The Gallery Layout */
+.photo-grid {
+  display: grid;
+  /* Automatically creates as many columns as will fit, with a minimum width of 340px */
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: 48px 32px; /* 48px vertical gap, 32px horizontal gap */
+  margin-top: 56px;
+  border-top: 1px solid var(--line, #e2e2df);
+  padding-top: 40px;
+}
+
+/* 2. Individual Photo Container */
+.photo-item {
+  margin: 0; /* Resets default browser figure margins */
+  display: flex;
+  flex-direction: column;
+  gap: 16px; /* Space between the image and the caption */
+}
+
+/* 3. Image Styling & Hover Effect */
+.photo-item .img-wrapper {
+  overflow: hidden;
+  border-radius: 6px;
+  border: 1px solid var(--line, #e2e2df);
+  background-color: rgba(0, 0, 0, 0.02); /* Faint background while image loads */
+}
+
+.photo-item img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3; /* Standard photography crop. Remove this if you want images to keep their native heights */
+  object-fit: cover;
+  transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+/* On hover, smoothly scale the image up slightly inside its container */
+.photo-item:hover img {
+  transform: scale(1.03);
+}
+
+/* 4. Caption Typography */
+.photo-item figcaption {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.photo-title {
+  font-family: var(--font-heading, 'Roboto Slab', serif);
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #111;
+}
+
+.photo-location {
+  font: 500 11px/1.2 var(--font-heading, 'Roboto Slab', serif);
+  letter-spacing: 0.09em;
+  /*text-transform: uppercase;*/
+  color: #323232;
+}
+
+.photo-time {
+  font: 350 11px/1.2 var(--font-heading, 'Roboto Slab', serif);
+  letter-spacing: 0.09em;
+  /*text-transform: uppercase;*/
+  color: #3f3f3f;
+}

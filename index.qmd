@@ -1,0 +1,94 @@
+---
+title: "Home"
+---
+
+```{=html}
+<div class="site-shell">
+  <aside class="site-sidebar">
+    <div class="identity">
+      <div class="profile-panel">
+      <img 
+        src="images/profile copy.jpg" 
+        alt="Kazi Ashraful Alam" 
+        class="profile-photo"
+      >
+      </div>
+      <div class="eyebrow">Computational Scientist</div>
+      <h1>Kazi Ashraful Alam</h1>
+      <p class="role">Statistical modeling<br>Machine learning<br>Computational biology</p>
+    </div>
+    <nav class="side-nav">
+      <a class="active" href="index.html">Home</a>
+      <a href="research.html">Research</a>
+      <a href="publications.html">Publications</a>
+      <a href="projects.html">Projects</a>
+      <a href="notes.html">Notes</a>
+      <a href="teaching.html">Teaching</a>
+      <a href="cv.html">CV</a>
+      <a href="photography.html">Photography</a>
+    </nav>
+    <div class="side-links">
+      <a href="https://github.com/ujnarx">GitHub ↗</a>
+      <a href="https://scholar.google.com/citations?user=RSqHkjgAAAAJ">Google Scholar ↗</a>
+      <a href="https://orcid.org/">ORCID ↗</a>
+      <a href="mailto:YOUR_EMAIL@example.com">Email ↗</a>
+    </div>
+  </aside>
+
+<!--Main text body-->
+
+  <main class="site-main home-main">
+    <section class="hero-grid">
+      <div class="hero-copy">
+        <div class="section-kicker">Bio</div>
+	<h2><em>Who I Am</em></h2>
+        <p>I am a physicist working at the intersection of <strong>statistical modeling, machine learning, and computational biology.</strong></p>
+        <p>My research is broadly concerned with understanding structure in complex, high-dimensional systems. I develop mathematical and computational methods for random matrix ensembles, spectral statistics, statistical inference, and machine learning, and apply these ideas to problems in physical and biological systems.</p>
+        <p>My earlier work focused on <strong>random matrix theory and mesoscopic disordered systems</strong>, including generalized random matrix ensembles, Muttalib–Borodin ensembles, and conductance statistics near the Anderson transition.</p>
+        <p>After finishing the graduate school, my interests have expanded toward <strong>machine learning and computational biology</strong>, particularly biological networks, metagenomics, high-dimensional molecular data, and interpretable models.</p>
+        <p>I am especially interested in problems where ideas from <strong>statistical physics and mathematics</strong> can provide structure, theory, or insight beyond purely predictive machine learning.</p>
+        <div class="button-row">
+          <a class="text-button" href="research.html">Explore research →</a>
+          <a class="text-button" href="cv.html">View CV →</a>
+        </div>
+      </div>
+
+<!--Profile picture-->
+<!--
+      <div class="profile-panel">
+  <img 
+    src="images/profile copy.jpg" 
+    alt="Kazi Ashraful Alam" 
+    class="profile-photo"
+  >
+</div>
+-->
+    </section>
+
+<!--Education & Experience-->
+
+	<section class="exp-section"><h3>Education & Experience</h3>
+		<div class="exp-row"><span>2025–Present</span><div><strong>Senior Research Investigaor</strong><p>icddr,b, Dhaka, Bangladesh</p></div></div>
+		<div class="exp-row"><span>2023–2025</span><div><strong>Postdoc in Machine Learning</strong><p>Moffitt Cancer Center, Florida, USA</p></div></div>
+		<div class="exp-row"><span>2014–2022</span><div><strong>Ph.D. in Physics</strong><p>University of Florida, Florida, USA</p></div></div>
+		<div class="exp-row"><span>2014–2017</span><div><strong>M.S. in Physics</strong><p>University of Florida, Florida, USA</p></div></div>
+		<div class="exp-row"><span>2008–2011</span><div><strong>B.Sc. in Physics</strong><p>University of Dhaka</p></div></div></section>
+
+    <section class="research-strip">
+      <div class="section-kicker">CURRENT DIRECTIONS</div>
+      <div class="direction-grid">
+        <a href="research.html#random-matrix-theory"><span>01</span>Random Matrix Theory</a>
+        <a href="research.html#scientific-machine-learning"><span>02</span>Scientific ML</a>
+        <a href="research.html#computational-biology"><span>03</span>Computational Biology</a>
+        <a href="research.html#disease-dynamics"><span>04</span>Network &amp; Disease Dynamics</a>
+      </div>
+    </section>
+<!--
+    <section class="statement">
+      <div class="section-kicker">A WORKING PRINCIPLE</div>
+      <blockquote>The goal is not only to predict a complex system, but to understand which structures make prediction possible.</blockquote>
+    </section>
+-->
+  </main>
+</div>
+```

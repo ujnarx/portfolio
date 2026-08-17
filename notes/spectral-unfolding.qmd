@@ -1,0 +1,16 @@
+---
+title: "Spectral Unfolding"
+---
+
+# Spectral Unfolding
+
+Unfolding removes the slowly varying density of states so that local spectral statistics can be compared across different ensembles.
+
+A useful workflow is:
+
+1. Compute the eigenvalues.
+2. Estimate the smooth integrated density.
+3. Map each eigenvalue to its unfolded coordinate.
+4. Compute nearest-neighbor spacings or other local statistics.
+
+This note is a placeholder for numerical examples and practical guidance.

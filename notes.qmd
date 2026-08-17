@@ -1,0 +1,17 @@
+---
+title: "Notes"
+---
+
+<div class="site-shell">
+<aside class="site-sidebar"><div class="identity"><div class="eyebrow">Computational Scientist</div><h1>Kazi Ashraful Alam</h1><p class="role">Statistical modeling<br>Machine learning<br>Computational biology</p></div><nav class="side-nav"><a href="index.html">Home</a><a href="research.html">Research</a><a href="publications.html">Publications</a><a href="projects.html">Projects</a><a href="notes.html">Notes</a><a href="teaching.html">Teaching</a><a href="cv.html">CV</a><a href="photography.html">Photography</a></nav><div class="side-links"><a href="https://github.com/ujnarx">GitHub ↗</a><a href="https://scholar.google.com/citations?user=RSqHkjgAAAAJ">Google Scholar ↗</a><a href="https://orcid.org/">ORCID ↗</a><a href="mailto:YOUR_EMAIL@example.com">Email ↗</a></div></aside>
+
+<main class="site-main"><div class="page-header"><div class="section-kicker">Briefs</div><h2>Notes</h2><p class="page-intro">Short technical notes, mathematical explorations, and working ideas.</p></div>
+
+<div class="notes-list">
+<a class="note-row" href="notes/marchenko-pastur.html"><span class="note-type">RMT</span><span><strong>Marchenko–Pastur law</strong><small>Wishart matrices, spectral density, and the high-dimensional limit.</small></span><span>→</span></a>
+<a class="note-row" href="notes/spectral-unfolding.html"><span class="note-type">RMT</span><span><strong>Spectral unfolding</strong><small>Why unfolding is needed before comparing local eigenvalue statistics.</small></span><span>→</span></a>
+<a class="note-row" href="notes/muttalib-borodin.html"><span class="note-type">RMT</span><span><strong>Muttalib–Borodin ensembles</strong><small>Generalized interactions, kernels, and numerical approaches.</small></span><span>→</span></a>
+<a class="note-row" href="notes/feature-selection-binary.html"><span class="note-type">ML</span><span><strong>Feature selection for binary data</strong><small>Comparing sparse statistical and tree-based approaches.</small></span><span>→</span></a>
+<a class="note-row" href="notes/rmt-metagenomics.html"><span class="note-type">BIO</span><span><strong>Random matrices in metagenomics</strong><small>Potential spectral signatures in high-dimensional microbial abundance data.</small></span><span>→</span></a>
+<a class="note-row" href="notes/transformers-biology.html"><span class="note-type">ML</span><span><strong>Transformers in biology</strong><small>Why attention-based models are useful for biological sequences and systems.</small></span><span>→</span></a>
+</div><div class="notes-foot">Notes are informal and may evolve into papers, software, or lectures.</div></main></div>

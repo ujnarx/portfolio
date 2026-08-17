@@ -1,0 +1,15 @@
+---
+title: "The Marchenko–Pastur Law"
+---
+
+# The Marchenko–Pastur Law
+
+A short note on the limiting eigenvalue density of sample covariance matrices.
+
+For a sample covariance matrix
+\[
+S=\frac{1}{M}XX^T,
+\]
+with an appropriate high-dimensional limit, the empirical spectrum converges to the Marchenko–Pastur distribution.
+
+This note is a placeholder for a fuller derivation and numerical examples.
