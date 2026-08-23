@@ -1,0 +1,62 @@
+---
+title: "Red, White, and Blue"
+---
+
+<div class="site-shell">
+<aside class="site-sidebar"><div class="identity"><div class="eyebrow">Computational Scientist</div><h1>Kazi Ashraful Alam</h1><p class="role">Statistical modeling<br>Machine learning<br>Computational biology</p></div><nav class="side-nav"><a href="index.html">Home</a><a href="research.html">Research</a><a href="publications.html">Publications</a><a href="projects.html">Projects</a><a href="notes.html">Notes</a><a href="teaching.html">Teaching</a><a href="cv.html">CV</a><a href="photography.html" class="active">Photography</a></nav><div class="side-links"><a href="[https://github.com/ujnarx](https://github.com/ujnarx)">GitHub ↗</a><a href="[https://scholar.google.com/citations?user=RSqHkjgAAAAJ](https://scholar.google.com/citations?user=RSqHkjgAAAAJ)">Google Scholar ↗</a><a href="[https://orcid.org/](https://orcid.org/)">ORCID ↗</a><a href="mailto:YOUR_EMAIL@example.com">Email ↗</a></div></aside>
+
+<!-- Main Content Area -->
+<main class="site-main">
+  
+<!-- Back Link -->
+<a href="photography.html" class="back-link">← Back to Albums</a>
+
+<div class="hero-copy"><h2>Red, White, and Blue</h2><p>A collection focused on coastal tones and maritime environments.</p></div>
+
+<!-- The Gallery Grid -->
+<div class="photo-grid">
+  
+<!-- Photo Item 1 -->
+<figure class="photo-item">
+<div class="img-wrapper">
+<a href="https://www.flickr.com/photos/ujnar/19470543910/" target="_blank">
+<img src="https://live.staticflickr.com/404/19470543910_5b1aa2436e_b.jpg" alt="Vilano Beach">
+</a>
+</div>
+<figcaption>
+<div class="photo-location">Vilano Beach, Florida</div>
+<div class="photo-time">December 2014</div>
+</figcaption>
+</figure>
+
+<!-- Photo Item 2 -->
+<figure class="photo-item">
+<div class="img-wrapper">
+<a href="https://www.flickr.com/photos/ujnar/24735215450/" target="_blank">
+<img src="https://live.staticflickr.com/1615/24735215450_f28c37d55e_b.jpg" alt="Jacksonville Beach">
+</a>
+</div>
+<figcaption>
+<div class="photo-location">Jacksonville Beach, Florida</div>
+<div class="photo-time">February 2016</div>
+</figcaption>
+</figure>
+
+<!-- Photo Item 3 -->
+<figure class="photo-item">
+<div class="img-wrapper">
+<a href="https://www.flickr.com/photos/ujnar/24616099300/" target="_blank">
+<img src="https://live.staticflickr.com/1706/24616099300_40ef1d5882_b.jpg" alt="Gainesville">
+</a>
+</div>
+<figcaption>
+<div class="photo-location">Gainesville, Florida</div>
+<div class="photo-time">February 2016</div>
+</figcaption>
+</figure>
+
+<!-- Add more <figure> items for this album here -->
+
+</div>
+</main>
+</div>

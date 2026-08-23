@@ -2,58 +2,42 @@
 title: "Photography"
 ---
 
-```{=html}
 <div class="site-shell">
-<aside class="site-sidebar"><div class="identity"><div class="eyebrow">Computational Scientist</div><h1>Kazi Ashraful Alam</h1><p class="role">Statistical modeling<br>Machine learning<br>Computational biology</p></div><nav class="side-nav"><a href="index.html">Home</a><a href="research.html">Research</a><a href="publications.html">Publications</a><a href="projects.html">Projects</a><a href="notes.html">Notes</a><a href="teaching.html">Teaching</a><a href="cv.html">CV</a><a href="photography.html">Photography</a></nav><div class="side-links"><a href="https://github.com/ujnarx">GitHub ↗</a><a href="https://scholar.google.com/citations?user=RSqHkjgAAAAJ">Google Scholar ↗</a><a href="https://orcid.org/">ORCID ↗</a><a href="mailto:YOUR_EMAIL@example.com">Email ↗</a></div></aside>
+<aside class="site-sidebar"><div class="identity"><div class="eyebrow">Computational Scientist</div><h1>Kazi Ashraful Alam</h1><p class="role">Statistical modeling<br>Machine learning<br>Computational biology</p></div><nav class="side-nav"><a href="index.html">Home</a><a href="research.html">Research</a><a href="publications.html">Publications</a><a href="projects.html">Projects</a><a href="notes.html">Notes</a><a href="teaching.html">Teaching</a><a href="cv.html">CV</a><a href="photography.html">Photography</a></nav><div class="side-links"><a href="[https://github.com/ujnarx](https://github.com/ujnarx)">GitHub ↗</a><a href="[https://scholar.google.com/citations?user=RSqHkjgAAAAJ](https://scholar.google.com/citations?user=RSqHkjgAAAAJ)">Google Scholar ↗</a><a href="[https://orcid.org/](https://orcid.org/)">ORCID ↗</a><a href="mailto:YOUR_EMAIL@example.com">Email ↗</a></div></aside>
 
 <!-- Main Content Area -->
-<main class="site-main"><div class="hero-copy"><div class="section-kicker">Albums</div><h2>Photography</h2><p>A collection of moments, landscapes, and observational studies captured outside of the laboratory and computational environments.</p></div>
-<!-- The Gallery Grid -->
-<div class="photo-grid">
-  
-<!-- Photo Item 1 -->
-<figure class="photo-item">
-  <div class="img-wrapper">
-  	<a href="https://www.flickr.com/photos/ujnar/19470543910/" target="_blank">
-    	<img src="https://live.staticflickr.com/404/19470543910_5b1aa2436e_b.jpg" alt="Description of photo">
-  	</a>
-  </div>
-  <figcaption>
-    <div class="photo-title"></div>
-    <div class="photo-location">Vilano Beach, Florida</div>
-    <div class="photo-time">December 2014</div>
-  </figcaption>
-</figure>
+<main class="site-main">
+<div class="hero-copy">
+  <div class="section-kicker">Albums</div>
+  <h2>Photography</h2>
+  <p>A collection of moments, landscapes, and observational studies captured outside of the laboratory and computational environments.</p>
+</div>
 
-<!-- Photo Item 2 -->
-<figure class="photo-item">
-  <div class="img-wrapper">
-  	<a href="https://www.flickr.com/photos/ujnar/5473530828" target="_blank">
-    	<img src="https://live.staticflickr.com/5293/5473530828_8d25142111_c.jpg" alt="Description of photo">
-    </a>
-  </div>
-  <figcaption>
-    <div class="photo-title"></div>
-    <div class="photo-location">Dhaka</div>
-    <div class="photo-time">February 2011</div>
-  </figcaption>
-</figure>
+<!-- Album Cards Grid -->
+<div class="album-card-grid">
 
-<!-- Photo Item 3 -->
-<figure class="photo-item">
-  <div class="img-wrapper">
-  	<a href="https://www.flickr.com/photos/ujnar/5104829501" target="_blank">
-    	<img src="https://live.staticflickr.com/1216/5104829501_1cf97663ff_c.jpg" alt="Description of photo">
-    </a>
-  </div>
-  <figcaption>
-    <div class="photo-title"></div>
-    <div class="photo-location">Manikgonj</div>
-    <div class="photo-time">September 2010</div>
-  </figcaption>
-</figure>
-
+<!-- Album 1 Card -->
+<a href="rwb.qmd" class="album-card">
+<div class="img-wrapper">
+<!-- CHOOSE YOUR COVER IMAGE HERE: Replace src with any image URL you want as the cover -->
+<img src="https://live.staticflickr.com/404/19470543910_5b1aa2436e_b.jpg" alt="Red, White, and Blue Cover">
+</div>
+<div class="album-card-info">
+<div class="album-card-title">Red, White, and Blue</div>
+<div class="album-card-meta">12 Photos · 2026</div>
+</div>
+</a>
+<!-- Album 2 Card -->
+<a href="rg.qmd" class="album-card">
+<div class="img-wrapper">
+<!-- CHOOSE YOUR COVER IMAGE HERE -->
+<img src="https://live.staticflickr.com/5293/5473530828_8d25142111_c.jpg" alt="Red and Green Cover">
+</div>
+<div class="album-card-info">
+<div class="album-card-title">Red and Green</div>
+<div class="album-card-meta">12 Photos · 2026</div>
+</div>
+</a>
 </div>
 </main>
 </div>
-```

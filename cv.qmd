@@ -5,10 +5,225 @@ title: "CV"
 <div class="site-shell">
 <aside class="site-sidebar"><div class="identity"><div class="eyebrow">Computational Scientist</div><h1>Kazi Ashraful Alam</h1><p class="role">Statistical modeling<br>Machine learning<br>Computational biology</p></div><nav class="side-nav"><a href="index.html">Home</a><a href="research.html">Research</a><a href="publications.html">Publications</a><a href="projects.html">Projects</a><a href="notes.html">Notes</a><a href="teaching.html">Teaching</a><a href="cv.html">CV</a><a href="photography.html">Photography</a></nav><div class="side-links"><a href="https://github.com/ujnarx">GitHub ↗</a><a href="https://scholar.google.com/citations?user=RSqHkjgAAAAJ">Google Scholar ↗</a><a href="https://orcid.org/">ORCID ↗</a><a href="mailto:YOUR_EMAIL@example.com">Email ↗</a></div></aside>
 
-<main class="site-main"><div class="page-header cv-header"><div><div class="section-kicker">Curriculum Vitae</div><h2>Kazi Ashraful Alam</h2><p class="page-intro">Physicist · Researcher · Scientific ML · Computational Biology</p></div><a class="download-button" href="cv/Kazi_Ashraful_Alam_CV.pdf">Download PDF ↗</a></div>
+<!-- Main Content Area -->
+<main class="site-main">
+<div class="page-header cv-header">
+<div>
+<div class="section-kicker">Curriculum Vitae</div>
+<h2>Kazi Ashraful Alam</h2>
+<p class="page-intro">Data Science · Computational Biology · Mathematical &amp; Statistical Modeling</p>
+</div>
+<!-- Assuming the PDF link remains external/placeholder -->
+<a class="download-button" href="/cv/Kazi_Ashraful_Alam_CV.pdf" target="_blank" rel="noopener">Download full CV ↗</a>
+</div>
 
-<section class="cv-section"><h3>Education</h3><div class="cv-row"><span>2014–2022</span><div><strong>Ph.D. in Physics</strong><p>University of Florida · Theoretical &amp; Computational Condensed Matter Physics</p></div></div><div class="cv-row"><span>2014–2017</span><div><strong>M.S. in Physics</strong><p>University of Florida</p></div></div><div class="cv-row"><span>2008–2011</span><div><strong>B.Sc. in Physics</strong><p>University of Dhaka</p></div></div></section>
-<section class="cv-section"><h3>Research</h3><div class="cv-row"><span>RMT</span><div><strong>Random Matrix Theory</strong><p>Generalized ensembles, Muttalib–Borodin ensembles, spectral statistics, disordered systems.</p></div></div><div class="cv-row"><span>ML</span><div><strong>Machine Learning</strong><p>Scientific ML, interpretable learning, graph neural networks, statistical inference.</p></div></div><div class="cv-row"><span>BIO</span><div><strong>Computational Biology</strong><p>RNA-seq, metagenomics, biological networks, survival analysis, high-dimensional data.</p></div></div></section>
-<section class="cv-section"><h3>Technical skills</h3><div class="skill-cloud"><span>Python</span><span>C++</span><span>Mathematica</span><span>SQL</span><span>NumPy</span><span>SciPy</span><span>Pandas</span><span>Scikit-learn</span><span>PyTorch</span><span>PyTorch Geometric</span><span>TensorFlow</span><span>Git</span><span>GitHub</span><span>LaTeX</span><span>Jupyter</span></div></section>
-<section class="cv-section"><h3>Teaching</h3><div class="cv-row"><span>500+</span><div><strong>Undergraduate students</strong><p>Physics laboratory instruction and quantitative data analysis.</p></div></div></section>
-</main></div>
+<!-------------------- EDUCATION SECTION -------------------->
+<section class="cv-section">
+<h3>Education</h3>
+<div class="cv-row">
+<span>2014–2022</span>
+<div>
+<strong>Ph.D. in Physics</strong>
+<p>University of Florida, Gainesville, FL</p>
+</div>
+</div>
+<div class="cv-row">
+<span>2014–2017</span>
+<div>
+<strong>M.S. in Physics</strong>
+<p>University of Florida, Gainesville, FL</p>
+</div>
+</div>
+<div class="cv-row">
+<span>2008–2012</span>
+<div>
+<strong>B.Sc. in Physics</strong>
+<p>University of Dhaka, Bangladesh</p>
+</div>
+</div>
+</section>
+
+<!-------------------- EXPERIENCE SECTION -------------------->
+<section class="cv-section">
+<h3>Work &amp; Research Experience</h3>
+<!-- Senior Research Investigator -->
+<div class="experience-entry">
+<h4>Senior Research Investigator</h4>
+<p class="date">Dec. 2025 – Present</p>
+<p><em>Genome Centre, icddr,b, Dhaka, Bangladesh</em></p>
+<ul>
+<li>Leading a Machine Learning group focused on public health applications.</li>
+<li>Developing AI/ML models for various epidemiological and biological problems.</li>
+<li>Taught an internal Machine Learning course to researchers.</li>
+</ul>
+</div>
+
+<!-- Applied Postdoctoral Fellow -->
+<div class="experience-entry">
+<h4>Applied Postdoctoral Fellow</h4>
+<p class="date">Dec. 2023 – May 2025</p>
+<p><em>Department of Machine Learning, Moffitt Cancer Center Tampa, FL</em></p>
+<ul>
+<li>Developing advanced neural network and machine learning models for cancer research.</li>
+<li>Estimating cancer survivability from genomic data using machine learning models.</li>
+</ul>
+</div>
+
+<!-- Researcher (UF) -->
+<div class="experience-entry">
+<h4>Researcher</h4>
+<p class="date">Feb 2023 – Jun 2023, Aug 2023 – Dec 2023</p>
+<p><em>Department of Physics, University of Florida Gainesville, FL</em></p>
+<ul>
+<li>Expanded on Ph.D. research projects in physics and computational science.</li>
+<li>Mentoring undergraduate students on various theoretical physics projects.</li>
+</ul>
+</div>
+
+<!-- Postdoctoral Associate (UF) -->
+<div class="experience-entry">
+<h4>Postdoctoral Associate</h4>
+<p class="date">June 2023 – Aug 2023</p>
+<p><em>Department of Electrical &amp; Computer Engineering, University of Florida Gainesville, FL</em></p>
+<ul>
+<li>Analyzed neural data from mice in an NIH-funded project.</li>
+<li>Developed a comprehensive data processing pipeline for cleaning raw data and inferring spikes.</li>
+</ul>
+</div>
+
+<!-- GTA (UF) -->
+<div class="experience-entry">
+<h4>Graduate Teaching Assistant</h4>
+<p class="date">Aug 2014 – July 2022</p>
+<p><em>Department of Physics, University of Florida Gainesville, FL</em></p>
+<ul>
+<li>Taught introductory physics labs and discussion sessions to hundreds of undergraduate students.</li>
+</ul>
+</div>
+</section>
+
+<!-------------------- RESEARCH HIGHLIGHTS/PROJECTS SECTION -------------------->
+<section class="cv-section">
+<h3>Key Research &amp; Projects</h3>
+<!-- Denoising and PCA -->
+<div class="project-entry">
+<h4>Denoising and PCA of meta-genomic data using random matrix theory</h4>
+<p class="date">Summer 2026</p>
+<p><em>High dimensional statistics, signal detection.</em></p>
+<ul>
+<li>Applying RMT techniques to denoise complex meta-genomic datasets.</li>
+</ul>
+</div>
+
+<!-- AI/ML in Public Health -->
+<div class="project-entry">
+<h4>AI/ML Applications in Public Health (icddr,b)</h4>
+<p class="date">Dec 2025</p>
+<p><em>Epidemiology, WGS, Meta-genomics.</em></p>
+<ul>
+<li>Modeling AMR dynamics using AI/ML in an One Health approach.</li>
+<li>Projects include ASD detection via microbiome imaging and IBD identification from metagenomic data.</li>
+</ul>
+</div>
+
+<!-- Universality of Diffusion models -->
+<div class="project-entry">
+<h4>Universality of Diffusion models</h4>
+<p class="date">Spring 2025 – Spring 2026</p>
+<p><em>Diffusion Models, Universal Function Approximation.</em></p>
+<ul>
+<li>Proving that conditional diffusion models can approximate target distributions arbitrarily well in KL divergence.</li>
+</ul>
+</div>
+
+<!-- Cancer survivability prediction -->
+<div class="project-entry">
+<h4>Cancer Survivability Prediction (GNN)</h4>
+<p class="date">Fall 2023</p>
+<p><em>Graph Neural Networks, RNA-seq Data Analysis.</em></p>
+<ul>
+<li>Using GNNs to predict survivability from genetic data of immunotherapy patients.</li>
+<li>Applying deep neural networks for survival analysis in oncology.</li>
+</ul>
+</div>
+
+<!-- Quantum machine learning -->
+<div class="project-entry">
+<h4>Quantum Machine Learning for Cancer Prediction</h4>
+<p class="date">Fall 2023</p>
+<p><em>Quantum ML, Transformers, CT/CBCT Data.</em></p>
+<ul>
+<li>Applying Quantum mechanical techniques to predict geometric changes in radiotherapy patients from image data.</li>
+</ul>
+</div>
+
+</section>
+
+
+<!-------------------- TEACHING SECTION -------------------->
+<section class="cv-section">
+<h3>Teaching Experience</h3>
+<!-- Course Designer & Instructor -->
+<div class="teaching-entry">
+<h4>Course Designer &amp; Instructor: Introduction to Machine Learning</h4>
+<p class="date">Summer 2026</p>
+<p><strong>Genome Centre, icddr,b Dhaka, Bangladesh</strong></p>
+<ul>
+<li>Designed and taught a new course from scratch for 30+ researchers.</li>
+<li>Developed curriculum, lectures, and notes that require minimal prior ML exposure.</li>
+</ul>
+</div>
+
+<!-- GTA (UF) - summarized -->
+<div class="teaching-entry">
+<h4>Graduate Teaching Assistant: Introductory Physics</h4>
+<p class="date">Aug 2014 – July 2022</p>
+<p><strong>University of Florida, Gainesville, FL</strong></p>
+<ul>
+<li>Instructed over 1000 undergraduate students in laboratory and discussion sessions.</li>
+</ul>
+</div>
+</section>
+
+
+<!-------------------- TECHNICAL SKILLS SECTION -------------------->
+<section class="cv-section">
+<h3>Technical Skills</h3>
+
+<!-- Grouping skills for better readability -->
+<h4>Programming &amp; Tools</h4>
+<div class="skill-cloud">
+<span>Python</span>
+<span>C++</span>
+<span>Mathematica</span>
+<span>SQL</span>
+<span>Git / GitHub</span>
+<span>LaTeX</span>
+<span>Jupyter Notebook</span>
+</div>
+
+<h4>Libraries & Frameworks</h4>
+<div class="skill-cloud">
+<span>NumPy</span>
+<span>Scikit-learn</span>
+<span>SciPy</span>
+<span>Pandas</span>
+<span>TensorFlow / Keras</span>
+<span>PyTorch</span>
+<span>matplotlib / seaborn</span>
+</div>
+
+<h4>Domain Expertise</h4>
+<div class="skill-cloud">
+<span>Deep Learning</span>
+<span>Survival Analysis</span>
+<span>RNA-Seq &amp; Metagenomics</span>
+<span>Random Matrix Theory</span>
+<span>Statistical Modeling</span>
+<span>HPC/Parallel Processing</span>
+</div>
+
+</section>
+
+</main>
+</div>

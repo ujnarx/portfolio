@@ -2,11 +2,18 @@
   --paper: #fbfbf8;
   --ink: #171816;
   --muted: #72736c;
+  --muted-light: #f0f1eb;
   --line: #dcdcd5;
   --accent: #195766;
   --accent-soft: #e4eff0;
   --max: 2100px;
   --side: 350px;
+  /* High-Contrast Additions */
+  --accent-warm: #b85233;         /* Terracotta primary complement */
+  --accent-warm-soft: #f7ece8;    /* Pale terracotta wash */
+  --accent-gold: #b87a24;         /* Amber/Ochre status */
+  --accent-alert: #852c3a;        /* Editorial oxblood */
+  --accent-success: #3c6e57;      /* Sage green */
 }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
@@ -16,8 +23,8 @@ body {
   color: var(--ink);
   font-family: "Iowan Old Style", "Charter", "Baskerville", "Georgia", serif;
   /* font-family: serif; */
-  font-size: 18px;
-  text-align: justify;
+  font-size: 17px;
+  text-align: left;
 }
 a { color: inherit; text-underline-offset: 3px; }
 #quarto-content, .page-columns, main.content {
@@ -39,7 +46,14 @@ main.content {
 .site-sidebar {
   position: sticky; top: 0; height: 100vh; padding: 60px 45px 45px;
   /*border-right: 1px solid var(--line);*/ background: rgba(251,251,248,.96);
-  display: flex; flex-direction: column; z-index: 5;
+  display: flex; flex-direction: column; z-index: 5; 
+  /* 1. Allows the sidebar to scroll vertically if the screen is too short */
+  overflow-y: auto;
+  overflow-x: hidden;
+
+  /* 2. Optional: Hides clunky scrollbars in modern browsers while keeping scrolling active */
+  scrollbar-width: thin;
+  scrollbar-color: var(--line) transparent;
 }
 .profile-panel {
   display: flex;
@@ -75,13 +89,24 @@ main.content {
 }
 .eyebrow { color: var(--accent); }
 .section-kicker { color: var(--accent); }
-.identity h1 { font-size: 30px; line-height: .94; letter-spacing: -.02em; font-weight: 500; margin: 13px 0 10px; }
-.identity .role { color: var(--muted); font-size: 18px; line-height: 1.22; margin: 0; }
+.identity h1 { font-size: 27px; line-height: .94; letter-spacing: -.02em; font-weight: 500; margin: 13px 0 10px; }
+.identity .role { color: var(--muted); font-size: 16px; line-height: 1.22; margin: 0; }
+
+/* Ensure the sections don't squish into each other before scrolling kicks in */
+.identity,
+.side-nav {
+  flex-shrink: 0;
+}
 .side-nav { display:flex; flex-direction:column; gap:4px; margin-top:52px; }
-.side-nav a { text-decoration:none; color:#64655f; padding:5px 0; font-size:17px; transition:.15s; }
+.side-nav a { text-decoration:none; color:#64655f; padding:5px 0; font-size:15px; transition:.15s; }
 .side-nav a:hover,.side-nav a.active { color:var(--accent); }
 .side-nav a.active { font-weight:600; }
-.side-links { margin-top:auto; display:flex; flex-direction:column; gap:6px; font: 12px/1.3 "IBM Plex Mono",monospace; }
+.side-links { 
+  margin-top:auto; 
+  padding-top: 5px; /* Guarantees breathing room above links if height collapses */
+  padding-bottom: 2px; /* Ensures the very last link never touches the bottom edge */
+  display: flex; flex-direction:column; gap:6px; font: 11px/1.3 "IBM Plex Mono",monospace;
+  flex-shrink: 0; /* Prevents the links from compressing */}
 .side-links a { color:#777870; text-decoration:none; }
 .side-links a:hover { color:var(--accent); }
 .site-main {
@@ -100,7 +125,7 @@ main.content {
   width:100%;
   min-width:0;
 }
-.hero-copy h2,.page-header h2 { font-size:clamp(35px,6vw,45px); line-height:.87; letter-spacing:-.03em; font-weight:500; margin:14px 0 30px; }
+.hero-copy h2,.page-header h2 { font-size:clamp(26px,6vw,37px); line-height:.87; letter-spacing:-.03em; font-weight:500; margin:14px 0 30px; }
 .hero-copy h2 em { color:var(--accent); font-style:normal; }
 .hero-copy p { max-width:680px; color:#484943; line-height:1.48; margin:0 0 17px; }
 .hero-copy .lead { color:var(--ink); font-size:22px; line-height:1.35; }
@@ -124,40 +149,40 @@ main.content {
 .spectral-equation span:first-child { color:var(--accent); font-size:32px; }
 .research-strip { margin-top:115px; border-top:1px solid var(--line); padding-top:24px; }
 .direction-grid { display:grid; grid-template-columns:1fr 1fr; margin-top:18px; }
-.direction-grid a { text-decoration:none; padding:17px 8px 17px 0; border-bottom:1px solid var(--line); font-size:20px; }
+.direction-grid a { text-decoration:none; padding:17px 8px 17px 0; border-bottom:1px solid var(--line); font-size:18px; }
 .direction-grid a:hover { color:var(--accent); }
 .direction-grid span { color:var(--accent); font:11px "IBM Plex Mono",monospace; margin-right:14px; }
 .statement { margin-top:105px; max-width:780px; }
 .statement blockquote { border:0; margin:20px 0 0; padding:0; font-size:clamp(30px,3.3vw,45px); line-height:1.06; letter-spacing:-.03em; }
 .page-header { margin-bottom:66px; }
 .page-header h2 { margin-bottom:17px; }
-.page-intro { max-width:720px; font-size:18px; line-height:1.4; color:#4c4d47; margin:0; }
+.page-intro { max-width:720px; font-size:17px; line-height:1.4; color:#4c4d47; margin:0; }
 .research-block { display:grid; grid-template-columns:70px minmax(0,900px); gap:25px; padding:46px 0; border-top:1px solid var(--line); }
 .research-number { color:var(--accent); font:11px "IBM Plex Mono",monospace; }
-.research-block h3,.project-card h3 { font-size:32px; line-height:1.05; font-weight:500; letter-spacing:-.03em; margin:0 0 16px; }
+.research-block h3,.project-card h3 { font-size:25px; line-height:1.05; font-weight:500; letter-spacing:-.03em; margin:0 0 16px; }
 .research-block p,.project-card p { max-width:780px; color:#4c4d47; line-height:1.48; margin:0 0 17px; }
 .tag-list { display:flex; flex-wrap:wrap; gap:7px; margin:18px 0 21px; }
 .tag-list span,.skill-cloud span { border:1px solid #d2d3cc; padding:5px 8px; color:#676861; font:11px "IBM Plex Mono",monospace; }
 .research-bridge { border-top:1px solid var(--line); margin-top:40px; padding-top:45px; color:var(--accent); font-size:24px; }
-.publication-note { max-width:760px; padding:17px 19px; background:#f0f1eb; color:#666760; font-size:15px; line-height:1.45; margin-bottom:58px; }
+.publication-note { max-width:760px; padding:17px 19px; background:var(--muted-light); color:#666760; font-size:15px; line-height:1.45; margin-bottom:58px; }
 .pub-year { display:grid; grid-template-columns:80px minmax(0,850px); gap:25px; padding:23px 0 32px; border-top:1px solid var(--line); }
-.pub-year > h3 { margin:0; color:var(--accent); font:12px "IBM Plex Mono",monospace; padding: 14px; }
+.pub-year > h3 { margin:0; color:var(--accent); font:11px "IBM Plex Mono",monospace; padding: 14px; }
 .publication { 
-  margin-bottom:38px; 
+  margin-bottom:0px; 
   /* 1. Add generous padding so the background color has room to breathe */
   padding: 14px; 
   /* 2. Pull the box outward by the exact same amount so the text stays aligned! */
   margin-left: -14px;
   margin-right: -14px;}
-.publication h4 { font-size:21px; line-height:1.1; font-weight:500; margin:0 0 9px; }
+.publication h4 { font-size:18px; line-height:1.1; font-weight:500; margin:0 0 9px; }
 /* 2. Hover State (What happens when the mouse enters) */
 .publication:hover {
-  background-color: #f0f1eb; /* A very subtle gray background highlight */
+  background-color: var(--muted-light); /* A very subtle gray background highlight */
   transform: scale(1.0);            /* Slides the entire row slightly to the right */
   border-bottom-color: transparent;      /* Hides the bottom border so it looks like a card */
   cursor: pointer;                       /* Changes the mouse arrow to a clicking hand */
 }
-.authors,.venue { margin:0 0 4px; color:#666760; }
+.authors,.venue { font-size:16px; margin:0 0 4px; color:#666760; }
 .venue { font-style:italic; }
 .pub-links { display:flex; gap:18px; margin-top:11px; font:10px "IBM Plex Mono",monospace; }
 .pub-links a { 
@@ -183,8 +208,8 @@ main.content {
 .notes-list { max-width:900px; border-top:1px solid var(--line); }
 .note-row { display:grid; grid-template-columns:72px minmax(0,1fr) 18px; gap:20px; padding:20px 0; border-bottom:1px solid var(--line); text-decoration:none; }
 .note-row:hover { color:var(--accent); }
-.note-row strong { display:block; font-size:22px; font-weight:500; }
-.note-row small { display:block; margin-top:3px; color:#777870; font-size:15px; }
+.note-row strong { display:block; font-size:20px; font-weight:500; }
+.note-row small { display:block; margin-top:3px; color:#777870; font-size:14px; }
 .note-type { color:var(--accent); }
 .notes-foot { margin-top:40px; color:#777870; font-size:15px; }
 
@@ -280,18 +305,82 @@ main.content {
 /*-------------------------------------------------------------*/
 
 .cv-header { display:flex; justify-content:space-between; gap:30px; align-items:end; }
-.download-button { border:1px solid #bcbdb6; padding:9px 12px; color:var(--accent); text-decoration:none; font:9px "IBM Plex Mono",monospace; white-space:nowrap; }
-.cv-section { margin-top:115px; max-width:900px; border-top:1px solid var(--line); padding:33px 0 42px; }
+.download-button { border:1px solid #bcbdb6; padding:9px 12px; color:var(--accent); text-decoration:none; font:9px "IBM Plex Mono",monospace; white-space:nowrap; transition: all 0.4s ease; }
+.download-button:hover {
+  background-color: var(--muted-light);
+  border-color: #d8d9d2;
+  }
+.cv-section { margin-top:50px; max-width:900px; border-top:1px solid var(--line); padding:33px 0 42px; }
 .cv-section > h3 { font-size:20px; font-weight:500; margin:0 0 28px; }
 .cv-row { display:grid; grid-template-columns:105px 1fr; gap:25px; margin-bottom:21px; }
 .cv-row > span { color:var(--accent); font:11px "IBM Plex Mono",monospace; }
-.cv-row strong { font-size:19px; font-weight:500; }
+.cv-row strong { font-size:17px; font-weight:500; }
 .cv-row p { margin:3px 0 0; color:#71726b; }
+/* --- STYLES FOR EXPERIENCE, PROJECTS, TEACHING --- */
+
+/* General Container for Detailed Entries */
+.experience-entry, .project-entry, .teaching-entry {
+    border-left: 3px solid var(--accent-warm);
+    padding-left: 20px;
+    padding-top: 4px;            /* Stretches border upwards */
+    padding-bottom: 1px;         /* Stretches border downwards */
+    margin-bottom: 24px;         /* Slightly reduced to balance the extra padding */
+}
+.experience-entry:hover, .project-entry:hover, .teaching-entry:hover {
+  background-color: var(--muted-light); /* A very subtle gray background highlight */
+  transform: scale(1.0);            /* Slides the entire row slightly to the right */
+  border-bottom-color: transparent;      /* Hides the bottom border so it looks like a card */
+  cursor: pointer;                       /* Changes the mouse arrow to a clicking hand */
+}
+
+/* Entry Headers (Title and Date) */
+.experience-entry h4, .project-entry h4, .teaching-entry h4 {
+    font-size: 17px;
+    margin: 0 0 5px 0;
+    font-weight: 600;
+}
+
+.date {
+    font-size: 13px;
+    color: #71726b;
+    margin: 0 0 8px 0; /* Spacing after the title */
+}
+
+/* Company/Institution Name (Strong emphasis) */
+.experience-entry p strong, .project-entry p strong, .teaching-entry p strong {
+    font-size: 16px;
+    color: #333;
+    display: block; /* Force the institution name onto its own line */
+    margin-bottom: 8px;
+}
+
+/* Bullet Points/Descriptions */
+.experience-entry ul, .project-entry ul, .teaching-entry ul {
+    list-style-type: disc;
+    padding-left: 25px;
+    margin-top: 10px;
+}
+.experience-entry li, .project-entry li, .teaching-entry li {
+    line-height: 1.4;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+/* Skill Cloud (Kept from original concept) */
+.skill-cloud span {
+    display: inline-block;
+    background-color: #eee;
+    padding: 5px 10px;
+    margin: 4px 8px 4px 0;
+    border-radius: 3px;
+    font-size: 12px;
+    transition: background-color 0.3s;
+}
 .exp-section { margin-top:115px; max-width:900px; border-top:1px solid var(--line); padding:33px 0 42px; }
 .exp-section > h3 { font: 500 11px/1.2 "IBM Plex Mono", monospace; letter-spacing: .13em; text-transform: uppercase; margin:0 0 28px; color: var(--accent);}
 .exp-row { display:grid; grid-template-columns:105px 1fr; gap:25px; margin-bottom:12px; border-bottom:1px solid var(--line); padding-bottom: 13px; }
 .exp-row > span { font:12px "IBM Plex Mono",monospace; }
-.exp-row strong { font-size:19px; font-weight:500; }
+.exp-row strong { font-size:17px; font-weight:500; }
 .exp-row p { margin:3px 0 0; color:#71726b; }
 .skill-cloud { display:flex; flex-wrap:wrap; gap:8px; }
 @media (max-width:900px) {
@@ -344,6 +433,126 @@ main.content {
 }
 @media (max-width: 900px) {
   .home-main { width: 100%; max-width: none; padding-top: 55px; }
+}
+@media (max-width: 620px) {
+  /* ... your other mobile rules ... */
+  
+  .album-card-grid { 
+    grid-template-columns: 1fr; /* Stacks them on top of each other only on phones */
+  }
+}
+
+/*---PHOTOS---------------------------------------------*/
+
+/* --- ALBUM INDEX CARDS --- */
+.album-card-grid {
+  display: grid;
+  
+  /* THIS IS THE FIX: Forces exactly 2 equal columns side-by-side */
+  grid-template-columns: 1fr 1fr; 
+  
+  /* Caps the width so they don't stretch too wide */
+  max-width: 800px; 
+  
+  gap: 40px; /* Space between the two albums */
+  margin-top: 56px;
+  border-top: 1px solid var(--line, #e2e2df);
+  padding-top: 40px;
+}
+
+.album-card {
+  text-decoration: none;
+  color: inherit;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.album-card .img-wrapper {
+  overflow: hidden;
+  border-radius: 6px;
+  border: 1px solid var(--line, #e2e2df);
+  background-color: rgba(0, 0, 0, 0.02);
+}
+
+.album-card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.album-card:hover img {
+  transform: scale(1.03);
+}
+
+.album-card-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.album-card-title {
+  font-family: var(--font-heading, 'Roboto Slab', serif);
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: #111;
+}
+
+.album-card-meta {
+  font: 500 11px/1.2 var(--font-mono, 'IBM Plex Mono', monospace);
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: #666;
+}
+
+/* Back Button for Individual Album Pages */
+.back-link {
+  display: inline-block;
+  font: 500 11px/1.2 var(--font-mono, 'IBM Plex Mono', monospace);
+  letter-spacing: .13em;
+  text-transform: uppercase;
+  color: var(--accent);
+  text-decoration: none;
+  margin-bottom: 24px;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+/* Album Section Spacing */
+.album-section {
+  margin-top: 64px; /* Space above each album */
+  margin-bottom: 80px; /* Space below each album */
+}
+
+/* Album Header Layout */
+.album-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--line, #e2e2df);
+  margin-bottom: 32px; /* Space between the header and the grid */
+}
+
+/* Album Title Styling */
+.album-header h3 {
+  font-family: var(--font-heading, 'Roboto Slab', serif);
+  font-size: 1.75rem;
+  font-weight: 500;
+  color: #111;
+  margin: 0;
+}
+
+/* Album Metadata (Right side) */
+.album-meta {
+  font: 500 11px/1.2 var(--font-mono, 'Roboto Mono', monospace);
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: #666;
 }
 
 /* 1. The Gallery Layout */

@@ -1,0 +1,63 @@
+---
+title: "Red and Green"
+---
+
+```{=html}
+<div class="site-shell">
+<aside class="site-sidebar"><div class="identity"><div class="eyebrow">Computational Scientist</div><h1>Kazi Ashraful Alam</h1><p class="role">Statistical modeling<br>Machine learning<br>Computational biology</p></div><nav class="side-nav"><a href="index.html">Home</a><a href="research.html">Research</a><a href="publications.html">Publications</a><a href="projects.html">Projects</a><a href="notes.html">Notes</a><a href="teaching.html">Teaching</a><a href="cv.html">CV</a><a href="photography.html" class="active">Photography</a></nav><div class="side-links"><a href="[https://github.com/ujnarx](https://github.com/ujnarx)">GitHub ↗</a><a href="[https://scholar.google.com/citations?user=RSqHkjgAAAAJ](https://scholar.google.com/citations?user=RSqHkjgAAAAJ)">Google Scholar ↗</a><a href="[https://orcid.org/](https://orcid.org/)">ORCID ↗</a><a href="mailto:YOUR_EMAIL@example.com">Email ↗</a></div></aside>
+
+<!-- Main Content Area -->
+<main class="site-main">
+  
+<!-- Back Link -->
+<a href="photography.html" class="back-link">← Back to Albums</a>
+
+<div class="hero-copy">
+  <h2>Red and Green</h2>
+  <p>A collection of moments captured in Dhaka and Manikgonj.</p>
+</div>
+
+<!-- The Gallery Grid -->
+<div class="photo-grid">
+  
+<!-- Photo Item 1 -->
+<figure class="photo-item">
+<div class="img-wrapper">
+<a href="https://www.flickr.com/photos/ujnar/5473530828" target="_blank">
+<img src="https://live.staticflickr.com/5293/5473530828_8d25142111_c.jpg" alt="Dhaka">
+</a>
+</div>
+<figcaption>
+<div class="photo-location">Dhaka</div>
+<div class="photo-time">February 2011</div>
+</figcaption>
+</figure>
+
+<!-- Photo Item 2 -->
+<figure class="photo-item">
+<div class="img-wrapper">
+<a href="https://www.flickr.com/photos/ujnar/5104829501" target="_blank">
+<img src="https://live.staticflickr.com/1216/5104829501_1cf97663ff_c.jpg" alt="Manikgonj">
+</a>
+</div>
+<figcaption>
+<div class="photo-location">Manikgonj</div>
+<div class="photo-time">September 2010</div>
+</figcaption>
+</figure>
+
+<!-- Photo Item 3 -->
+<figure class="photo-item">
+<div class="img-wrapper">
+<a href="https://www.flickr.com/photos/ujnar/6493432877" target="_blank">
+<img src="https://live.staticflickr.com/7007/6493432877_bdbf6d4cd5_b.jpg" alt="Manikgonj">
+</a>
+</div>
+<figcaption>
+<div class="photo-location">Manikgonj</div>
+<div class="photo-time">December 2011</div>
+</figcaption>
+</figure>
+</div>
+</main>
+</div>
